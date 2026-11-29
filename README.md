@@ -1,7 +1,6 @@
 # BAH 2026 — PS_02: Generative AI-Based Cloud Removal for LISS-IV Satellite Imagery
 ## Project Documentation
 
-**Team Role:** Somil Goyal — ML/CV  
 **Hackathon:** Bhartiya Antariksha Hackathon 2026  
 **Problem Statement:** PS_02 — Cloud removal and reconstruction for LISS-IV satellite imagery  
 **Date:** June 2026
